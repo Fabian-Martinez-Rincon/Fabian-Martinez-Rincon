@@ -1,99 +1,58 @@
-# Fabian Martínez Rincón
+Analista Programador Universitario | Data Engineer
 
-Analista Programador Universitario y estudiante de la **Licenciatura en Sistemas (Plan 2021)** de la Facultad de Informática de la Universidad Nacional de La Plata.
 
-[Sitio web](https://fabianmartinezrincon.com/) · [LinkedIn](https://www.linkedin.com/in/fabian-martinez-rincon/) · [YouTube](https://www.youtube.com/@FabianMartinezRincon)
 
-## Materias de la Licenciatura en Sistemas
+[![Portfolio](https://img.shields.io/badge/Site%20%e2%86%97-2CA5E0?style=flat&color=black&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZTRmZGZmIiBkPSJNMTIgMjJDNi40NzcgMjIgMiAxNy41MjMgMiAxMlM2LjQ3NyAyIDEyIDJzMTAgNC40NzcgMTAgMTBzLTQuNDc3IDEwLTEwIDEwbS0yLjI5LTIuMzMzQTE3LjkgMTcuOSAwIDAgMSA4LjAyNyAxM0g0LjA2MmE4LjAxIDguMDEgMCAwIDAgNS42NDggNi42NjdNMTAuMDMgMTNjLjE1MSAyLjQzOS44NDggNC43MyAxLjk3IDYuNzUyQTE1LjkgMTUuOSAwIDAgMCAxMy45NyAxM3ptOS45MDggMGgtMy45NjVhMTcuOSAxNy45IDAgMCAxLTEuNjgzIDYuNjY3QTguMDEgOC4wMSAwIDAgMCAxOS45MzggMTNNNC4wNjIgMTFoMy45NjVBMTcuOSAxNy45IDAgMCAxIDkuNzEgNC4zMzNBOC4wMSA4LjAxIDAgMCAwIDQuMDYyIDExbTUuOTY5IDBoMy45MzhBMTUuOSAxNS45IDAgMCAwIDEyIDQuMjQ4QTE1LjkgMTUuOSAwIDAgMCAxMC4wMyAxMW00LjI1OS02LjY2N0ExNy45IDE3LjkgMCAwIDEgMTUuOTczIDExaDMuOTY1YTguMDEgOC4wMSAwIDAgMC01LjY0OC02LjY2NyIvPjwvc3ZnPg==)](https://fabianmartinezrincon.com/)&nbsp;
+[![Visitas](https://komarev.com/ghpvc/?username=fabian-martinez-rincon&style=flat&label=View&color=000000)](https://fabianmartinezrincon.com/)
 
-Este índice reúne mis apuntes, prácticas, parciales y proyectos siguiendo el orden oficial del Plan 2021 de la UNLP.
 
-**Estado:** ✅ repositorio disponible · 🟡 material relacionado o parcial · ⬜ pendiente
+## <img alt="GIF" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZHRrd2p0c3k5YnZwemF1bjBrc21mcWd1c25neGJ6ZHZiMm1rbHQycyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/t2l7WH9MkvhidYDKui/giphy.gif" width="25" /> Primero | Analista Programador Universitario <img alt="GIF" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZHRrd2p0c3k5YnZwemF1bjBrc21mcWd1c25neGJ6ZHZiMm1rbHQycyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/t2l7WH9MkvhidYDKui/giphy.gif" width="25" />
 
-### Curso de ingreso
 
-| Código | Materia | Repositorio | Estado |
-|---|---|---|:---:|
-| `CNE` | Expresión de Problemas y Algoritmos | [EPA](https://github.com/Fabian-Martinez-Rincon/EPA) | ✅ |
-| `CNC` | Conceptos de Organización de Computadoras | [COC](https://github.com/Fabian-Martinez-Rincon/COC) | ✅ |
-| `CNM` | Matemática 0 | — | ⬜ |
+<a href="https://github.com/Fabian-Martinez-Rincon/CADP-Programacion-1"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=CADP-Programacion-1&theme=react&bg_color=00000000&title_color=FCF800&icon_color=F8D866&hide_border=true&show_icons=false" alt="readme-typing-svg"></a>
+<a href="https://github.com/Fabian-Martinez-Rincon/Taller-de-Programacion"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=Taller-de-Programacion&theme=react&bg_color=00000000&title_color=FCF800&icon_color=F8D866&hide_border=true&show_icons=false" alt="custom-icon-badges"></a>
+<a href="https://github.com/Fabian-Martinez-Rincon/Arquitectura-de-Computadoras"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=Arquitectura-de-Computadoras&theme=react&bg_color=00000000&title_color=FCF800&icon_color=F8D866&hide_border=true&show_icons=false" alt="readme-typing-svg">
+<a href="https://github.com/Fabian-Martinez-Rincon/Organizacion_de_Computadoras"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=Organizacion_de_Computadoras&theme=react&bg_color=00000000&title_color=FCF800&icon_color=F8D866&hide_border=true&show_icons=false&show_description=false" alt="readme-typing-svg">
+<a href="https://github.com/Fabian-Martinez-Rincon/EI-Materias"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=EI-Materias&theme=react&bg_color=00000000&title_color=FCF800&icon_color=F8D866&hide_border=true&show_icons=false&show_description=false" alt="readme-typing-svg">
+<a href="https://github.com/Fabian-Martinez-Rincon/Mega-Conversor-OC"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=Mega-Conversor-OC&theme=react&bg_color=00000000&title_color=FCF800&icon_color=F8D866&hide_border=true&show_icons=false&show_description=false" alt="readme-typing-svg">
 
-### Primer año
 
-| Semestre | Código | Materia | Repositorio | Estado |
-|:---:|---|---|---|:---:|
-| 1 | `SI106` | Conceptos de Algoritmos, Datos y Programas | [CADP-Programacion-1](https://github.com/Fabian-Martinez-Rincon/CADP-Programacion-1) | ✅ |
-| 1 | `SI104` | Organización de Computadoras | [Organizacion_de_Computadoras](https://github.com/Fabian-Martinez-Rincon/Organizacion_de_Computadoras) | ✅ |
-| 1 | `SI101` | Matemática 1 | — | ⬜ |
-| 2 | `SI107` | Taller de Programación | [Taller-de-Programacion](https://github.com/Fabian-Martinez-Rincon/Taller-de-Programacion) | ✅ |
-| 2 | `SI105` | Arquitectura de Computadoras | [Arquitectura-de-Computadoras](https://github.com/Fabian-Martinez-Rincon/Arquitectura-de-Computadoras) | ✅ |
-| 2 | `SI102` | Matemática 2 | — | ⬜ |
 
-### Segundo año
+## <img alt="GIF" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZm5saXBjZGc5OWtsc2M5bHJ4ZmFzaW8yemlteXJpazNiaXpzNnhleiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/kEQfrwx0OHFS4HXPHQ/giphy.gif" width="35" />  Segundo | Analista Programador Universitario <img alt="GIF" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZm5saXBjZGc5OWtsc2M5bHJ4ZmFzaW8yemlteXJpazNiaXpzNnhleiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/kEQfrwx0OHFS4HXPHQ/giphy.gif" width="35" />
 
-| Semestre | Código | Materia | Repositorio | Estado |
-|:---:|---|---|---|:---:|
-| 3 | `SI209` | Fundamentos de Organización de Datos | [FOD](https://github.com/Fabian-Martinez-Rincon/FOD) | ✅ |
-| 3 | `SI203` | Algoritmos y Estructuras de Datos | [AyED](https://github.com/Fabian-Martinez-Rincon/AyED) | ✅ |
-| 3 | `SI207` | Seminario de Lenguajes | [Seminario de Lenguajes — Python](https://github.com/Fabian-Martinez-Rincon/Seminario-de-Lenguajes-Python) | ✅ |
-| 4 | `SI210` | Diseño de Bases de Datos | [DBD](https://github.com/Fabian-Martinez-Rincon/DBD) | ✅ |
-| 4 | `SI202` | Ingeniería de Software 1 | [Ingenieria-de-Software1](https://github.com/Fabian-Martinez-Rincon/Ingenieria-de-Software1) | ✅ |
-| 4 | `SI206` | Orientación a Objetos 1 | [Orientacion-a-Objetos1](https://github.com/Fabian-Martinez-Rincon/Orientacion-a-Objetos1) | ✅ |
-| 4 | `SI204` | Introducción a los Sistemas Operativos | [ISO](https://github.com/Fabian-Martinez-Rincon/ISO) | ✅ |
-| 4 | `SI208` | Taller de Lectocomprensión y Traducción en Inglés | [Ingles](https://github.com/Fabian-Martinez-Rincon/Ingles) | ✅ |
 
-### Tercer año
 
-| Semestre | Código | Materia | Repositorio | Estado |
-|:---:|---|---|---|:---:|
-| 5 | `SI308` | Matemática 3 | — | ⬜ |
-| 5 | `SI302` | Ingeniería de Software 2 | [Ingenieria-de-Software2](https://github.com/Fabian-Martinez-Rincon/Ingenieria-de-Software2) | ✅ |
-| 5 | `SI306` | Conceptos y Paradigmas de Lenguajes de Programación | [CPLP](https://github.com/Fabian-Martinez-Rincon/CPLP) | ✅ |
-| 5 | `SI307` | Orientación a Objetos 2 | [Orientacion-a-Objetos-2](https://github.com/Fabian-Martinez-Rincon/Orientacion-a-Objetos-2) | ✅ |
-| 6 | `SI304` | Redes y Comunicaciones | [Redes-y-Comunicaciones](https://github.com/Fabian-Martinez-Rincon/Redes-y-Comunicaciones) | ✅ |
-| 6 | `SI301` | Programación Concurrente | [Programacion-Concurrente](https://github.com/Fabian-Martinez-Rincon/Programacion-Concurrente) | ✅ |
-| 6 | `SI305` | Proyecto de Software | [Proyecto-de-Software](https://github.com/Fabian-Martinez-Rincon/Proyecto-de-Software) | ✅ |
-| 6 | `S0303` | Bases de Datos 1 | [Base-de-datos-1](https://github.com/Fabian-Martinez-Rincon/Base-de-datos-1) | ✅ |
+<a href="https://github.com/Fabian-Martinez-Rincon/Orientacion-a-Objetos1"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=Orientacion-a-Objetos1&theme=react&bg_color=00000000&title_color=F9A65D&icon_color=F8D866&hide_border=true&show_icons=false" alt="dice-roll-albert-ext"></a>
+<a href="https://github.com/Fabian-Martinez-Rincon/AyED"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=ayed&theme=react&bg_color=00000000&title_color=F9A65D&icon_color=F8D866&hide_border=true&show_icons=false" alt="readme-typing-svg"></a>
+<a href="https://github.com/Fabian-Martinez-Rincon/FOD"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=FOD&theme=react&bg_color=00000000&title_color=F9A65D&icon_color=F8D866&hide_border=true&show_icons=false" alt="dice-roll-albert-ext"></a>
+<a href="https://github.com/Fabian-Martinez-Rincon/Seminario-de-Lenguajes-Python"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=Seminario-de-Lenguajes-Python&theme=react&bg_color=00000000&title_color=F9A65D&icon_color=F8D866&hide_border=true&show_icons=false&show_description=false" alt="custom-icon-badges"></a>
+<a href="https://github.com/Fabian-Martinez-Rincon/ISO"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=ISO&theme=react&bg_color=00000000&title_color=F9A65D&icon_color=F8D866&hide_border=true&show_icons=false&show_description=false" alt="readme-typing-svg"></a>
+<a href="https://github.com/Fabian-Martinez-Rincon/Ingenieria-de-Software1"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=Ingenieria-de-Software1&theme=react&bg_color=00000000&title_color=F9A65D&icon_color=F8D866&hide_border=true&show_icons=false&show_description=false" alt="custom-icon-badges"></a>
 
-### Cuarto año
+## <img alt="GIF" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZG4xMngwMndhY2h1cTJxbHRsaDBlYjdqcjRkOWQzc216OHQyc2dwNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/tijXdwSLrnC9KyeLMi/giphy.gif" width="25" /> Tercero | Analista Programador Universitario  <img alt="GIF" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZG4xMngwMndhY2h1cTJxbHRsaDBlYjdqcjRkOWQzc216OHQyc2dwNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/tijXdwSLrnC9KyeLMi/giphy.gif" width="25" />
 
-| Semestre | Código | Materia | Repositorio | Estado |
-|:---:|---|---|---|:---:|
-| 7 | `S0407` | Fundamentos de la Teoría de la Computación | [FTC](https://github.com/Fabian-Martinez-Rincon/FTC) | ✅ |
-| 7 | `SI403` | Sistemas Operativos | — | ⬜ |
-| 7 | `SI405` | Bases de Datos 2 | [Base-De-Datos](https://github.com/Fabian-Martinez-Rincon/Base-De-Datos) | 🟡 |
-| 7 | `S0406` | Ingeniería de Software 3 | [Ingenieria-de-Software-3](https://github.com/Fabian-Martinez-Rincon/Ingenieria-de-Software-3) | ✅ |
-| 8 | `S0410` | Sistemas y Organizaciones | [Sistemas-y-Organizaciones](https://github.com/Fabian-Martinez-Rincon/Sistemas-y-Organizaciones) | ✅ |
-| 8 | `SI409` | Matemática 4 | [Mate-4](https://github.com/Fabian-Martinez-Rincon/Mate-4) | ✅ |
-| 8 | `S0408` | Desarrollo de Software en Sistemas Distribuidos | — | ⬜ |
-| 8 | — | Optativa 1 LS | [Big Data](https://github.com/Fabian-Martinez-Rincon/big-data) | 🟡 |
+<a href="https://github.com/Fabian-Martinez-Rincon/Programacion-Concurrente"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=Programacion-Concurrente&theme=react&bg_color=00000000&title_color=0097ff&icon_color=F8D866&hide_border=true&i&show_icons=false" alt="dice-roll-albert-ext"></a>
+<a href="https://github.com/Fabian-Martinez-Rincon/Redes-y-Comunicaciones"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=Redes-y-Comunicaciones&theme=react&bg_color=00000000&title_color=0097ff&icon_color=F8D866&hide_border=true&i&show_icons=false" alt="dice-roll-albert-ext"></a>
+<a href="https://github.com/Fabian-Martinez-Rincon/CPLP"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=CPLP&theme=react&bg_color=00000000&title_color=0097ff&icon_color=F8D866&hide_border=true&i&show_icons=false" alt="dice-roll-albert-ext"></a>
+<a href="https://github.com/Fabian-Martinez-Rincon/Proyecto-de-Software"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=Proyecto-de-Software&theme=react&bg_color=00000000&title_color=0097ff&icon_color=F8D866&hide_border=true&i&show_icons=false&show_description=false" alt="custom-icon-badges"></a>
+<a href="https://github.com/Fabian-Martinez-Rincon/Orientacion-a-Objetos-2"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=Orientacion-a-Objetos-2&theme=react&bg_color=00000000&title_color=0097ff&icon_color=F8D866&hide_border=true&i&show_icons=false&show_description=false" alt="custom-icon-badges"></a>
+<a href="https://github.com/Fabian-Martinez-Rincon/Ingenieria-de-Software2"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=Ingenieria-de-Software2&theme=react&bg_color=00000000&title_color=0097ff&icon_color=F8D866&hide_border=true&i&show_icons=false&show_description=false" alt="custom-icon-badges"></a>
+<a href="https://github.com/Fabian-Martinez-Rincon/TTPS-Opcion-E"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=TTPS-Opcion-E&theme=react&bg_color=00000000&title_color=0097ff&icon_color=F8D866&hide_border=true&i&show_icons=false&show_description=false" alt="custom-icon-badges"></a>
+<a href="https://github.com/Fabian-Martinez-Rincon/Base-de-datos-1"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=Base-de-datos-1&theme=react&bg_color=00000000&title_color=0097ff&icon_color=F8D866&hide_border=true&i&show_icons=false&show_description=false" alt="custom-icon-badges"></a>
 
-### Quinto año
+## <img alt="GIF" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExYzNiOTFmbWQ0aWtpYjU2engxcjB4YnRrZXdhb3owMzIxcTRsNnFwNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/WmXZ7qL6YXm8mm7pT7/giphy.gif" width="25" /> Cuarto | Licenciatura en Sistemas <img alt="GIF" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExYzNiOTFmbWQ0aWtpYjU2engxcjB4YnRrZXdhb3owMzIxcTRsNnFwNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/WmXZ7qL6YXm8mm7pT7/giphy.gif" width="25" />
 
-| Semestre | Código | Materia | Repositorio | Estado |
-|:---:|---|---|---|:---:|
-| 9 | `SI504` | Aspectos Sociales y Profesionales de Informática | [Aspectos-Sociales](https://github.com/Fabian-Martinez-Rincon/Aspectos-Sociales) | ✅ |
-| 9 | `SI505` | Aspectos Éticos, Sociales y Profesionales Avanzados de Informática | [Aspectos-Sociales-Avanzados](https://github.com/Fabian-Martinez-Rincon/Aspectos-Sociales-Avanzados) | ✅ |
-| 9 | — | Optativa 2 LS | [Deep Learning](https://github.com/Fabian-Martinez-Rincon/Deep-Learning) | 🟡 |
-| 9 | `0I503` | Tesina de Licenciatura en Sistemas | — | ⬜ |
+<a href="https://github.com/Fabian-Martinez-Rincon/Ingenieria-de-Software-3"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=Ingenieria-de-Software-3&theme=react&bg_color=00000000&title_color=00ff93&icon_color=F8D866&hide_border=true&i&show_icons=false" alt="custom-icon-badges"></a>
+<a href="https://github.com/Fabian-Martinez-Rincon/big-data"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=big-data&theme=react&bg_color=00000000&title_color=00ff93&icon_color=F8D866&hide_border=true&i&show_icons=false" alt="custom-icon-badges"></a>
+<a href="https://github.com/Fabian-Martinez-Rincon/Sistemas-y-Organizaciones"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=Sistemas-y-Organizaciones&theme=react&bg_color=00000000&title_color=00ff93&icon_color=F8D866&hide_border=true&i&show_icons=false" alt="custom-icon-badges"></a>
+<a href="https://github.com/Fabian-Martinez-Rincon/mate-4"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=Mate-4&theme=react&bg_color=00000000&title_color=00ff93&icon_color=F8D866&hide_border=true&i&show_icons=false" alt="custom-icon-badges"></a>
 
-## Material educativo complementario
+## <img alt="GIF" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExajQwNWMybDF4djF2emtneTB0M2ppNmRwZ3BwMHBiYnFpaHNrb3RkcSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/zv3EHLIABZI6w14kFs/giphy.gif" width="25" /> Quinto | Licenciatura en Sistemas <img alt="GIF" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExajQwNWMybDF4djF2emtneTB0M2ppNmRwZ3BwMHBiYnFpaHNrb3RkcSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/zv3EHLIABZI6w14kFs/giphy.gif" width="25" />
 
-- [TALLER-FABOSISTEMAS](https://github.com/Fabian-Martinez-Rincon/TALLER-FABOSISTEMAS): material preparado para clases de Taller de Programación.
-- [Cursos-Programacion](https://github.com/Fabian-Martinez-Rincon/Cursos-Programacion): cursos y recursos generales de programación.
-- [Proyectos-AYP2](https://github.com/Fabian-Martinez-Rincon/Proyectos-AYP2): proyectos integradores de programación.
+<a href="https://github.com/Fabian-Martinez-Rincon/Aspectos-Sociales"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=Aspectos-Sociales&theme=react&bg_color=00000000&title_color=ff6800&icon_color=F8D866&hide_border=true&i&show_icons=false" alt="custom-icon-badges"></a>
+<a href="https://github.com/Fabian-Martinez-Rincon/Aspectos-Sociales-Avanzados"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=Aspectos-Sociales-Avanzados&theme=react&bg_color=00000000&title_color=ff6800&icon_color=F8D866&hide_border=true&i&show_icons=false" alt="custom-icon-badges"></a>
+<a href="https://github.com/Fabian-Martinez-Rincon/Ingles"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Fabian-Martinez-Rincon&repo=Ingles&theme=react&bg_color=00000000&title_color=ff6800&icon_color=F8D866&hide_border=true&i&show_icons=false" alt="custom-icon-badges"></a>
 
-## Proyectos destacados
+<img src= 'https://i.gifer.com/origin/8c/8cd3f1898255c045143e1da97fbabf10_w200.gif' height="20" width="100%">
 
-- [Galleriix](https://github.com/Fabian-Martinez-Rincon/Galleriix-Frontend): aplicación web con frontend y [backend](https://github.com/Fabian-Martinez-Rincon/Galleriix-Backend).
-- [Homelab](https://github.com/Fabian-Martinez-Rincon/homelab): infraestructura y servicios de laboratorio personal.
-- [modify-SQL](https://github.com/Fabian-Martinez-Rincon/modify-SQL): comparación de bases de datos y detección de diferencias.
 
-## Criterio de organización
-
-- Un repositorio canónico por materia siempre que sea posible.
-- Nombres descriptivos y enlaces directos, sin tarjetas generadas por servicios externos.
-- Los repositorios incompletos permanecen visibles como material parcial.
-- Las materias sin material se muestran como pendientes para conservar el mapa completo del plan.
-
-> El plan y las correlatividades pueden cambiar. Para información académica oficial, consultá la [Facultad de Informática de la UNLP](https://www.info.unlp.edu.ar/licenciatura-en-sistemas-plan-2021/).
